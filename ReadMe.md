@@ -1,3 +1,8 @@
+#LNJSDE
+The code related to the paper below: 
+Yuchen Wang, Dongpeng Hou, Chao Gao, Xianghua Li, Learning neural jump stochastic differential equations with latent graph for multivariate temporal point processes, The 34th International Joint Conference on Artificial Intelligence (IJCAI25), 2025, 3444-3452
+
+
 Use train.py 
 
 ```
